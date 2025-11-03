@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TreeView?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="900.0" style="-fx-background-color: #dddddd;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bethesdacarrental2.vehicles.VehiclesController">
+   <children>
+      <Line endX="800.0" startX="-100.0" stroke="#970707" strokeWidth="5.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="60.0" />
+      <Pane layoutX="248.0" prefHeight="60.0" style="-fx-border-color: grey; -fx-border-insets: 2; -fx-border-style: dashed;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <Label layoutX="69.0" layoutY="1.0" text="Bethesda Car Rental - Vehicles Inventory" textFill="#001aff">
+               <font>
+                  <Font name="System Bold" size="40.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <TreeView fx:id="tvwVehicles" layoutY="134.0" prefHeight="200.0" prefWidth="300.0" AnchorPane.bottomAnchor="60.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="65.0" />
+      <VBox layoutX="467.0" layoutY="126.0" prefHeight="200.0" prefWidth="600.0" AnchorPane.bottomAnchor="60.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="65.0">
+         <children>
+            <TableView fx:id="lvwVehicles" prefHeight="200.0" prefWidth="200.0">
+              <columns>
+                <TableColumn fx:id="colTagNumber" prefWidth="64.0" text="Tag #" />
+                <TableColumn fx:id="colMake" prefWidth="70.0" text="Make" />
+                  <TableColumn fx:id="colModel" prefWidth="77.0" text="Model" />
+                  <TableColumn fx:id="colDoors" prefWidth="68.0" text="Doors" />
+                  <TableColumn fx:id="colPassengers" prefWidth="90.0" text="Passengers" />
+                  <TableColumn fx:id="colCondition" prefWidth="75.0" text="Condition" />
+                  <TableColumn fx:id="colCategory" prefWidth="74.0" text="Category" />
+                  <TableColumn fx:id="colAvailability" prefWidth="82.0" text="Availablility" />
+              </columns>
+            </TableView>
+            <ImageView fx:id="pbxVehicle" fitHeight="275.0" fitWidth="600.0" pickOnBounds="true" preserveRatio="true" />
+         </children>
+      </VBox>
+      <HBox alignment="CENTER_RIGHT" layoutY="490.0" prefHeight="60.0" prefWidth="200.0" spacing="10.0" style="-fx-border-color: grey; -fx-border-insets: 2; -fx-border-style: dashed;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+         <children>
+            <Button fx:id="btnNewVehicle" maxWidth="100.0" mnemonicParsing="false" onAction="#btnNewVehicleClick" prefWidth="100.0" text="New Vehicle..." />
+            <Button fx:id="btnClose" mnemonicParsing="false" onAction="#btnCloseClick" prefWidth="80.0" text="Close" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </HBox>
+   </children>
+</AnchorPane>

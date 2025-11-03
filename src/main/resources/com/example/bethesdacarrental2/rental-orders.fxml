@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="1400.0" style="-fx-background-color: #dddddd;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.bethesdacarrental2.rentalorders.RentalOrdersController">
+   <children>
+      <ScrollPane prefHeight="270.0" prefWidth="1900.0">
+        <content>
+          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="200.0" prefWidth="1900.0">
+               <children>
+                  <TableView fx:id="lvwRentalOrders" prefHeight="222.0" prefWidth="2100.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-200.0" AnchorPane.topAnchor="0.0">
+                    <columns>
+                      <TableColumn fx:id="colReceiptOrderNumber" prefWidth="75.0" text="Receipt #" />
+                      <TableColumn fx:id="colProcessedDate" prefWidth="98.0" text="Date Processed" />
+                        <TableColumn fx:id="colEmployee" prefWidth="97.0" text="Processed By" />
+                        <TableColumn fx:id="colCustomerFirstName" minWidth="2.0" prefWidth="137.0" text="Customer First Name" />
+                        <TableColumn fx:id="colCustomerLastName" minWidth="0.0" prefWidth="81.0" text="Last Name" />
+                        <TableColumn fx:id="colCustomerAddress" prefWidth="67.0" text="Address" />
+                        <TableColumn fx:id="colCustomerCity" prefWidth="53.0" text="City" />
+                        <TableColumn fx:id="colCustomerState" prefWidth="75.0" text="State" />
+                        <TableColumn fx:id="colCustomerZIPCode" prefWidth="75.0" text="ZIP Code" />
+                        <TableColumn fx:id="colVehicle" prefWidth="75.0" text="Vehicle" />
+                        <TableColumn fx:id="colVehicleCondition" prefWidth="75.0" text="Condition" />
+                        <TableColumn fx:id="colTank" prefWidth="75.0" text="Tank Level" />
+                        <TableColumn fx:id="colMileageStart" prefWidth="85.0" text="Mileage Start" />
+                        <TableColumn fx:id="colMileageEnd" prefWidth="75.0" text="Mileage End" />
+                        <TableColumn fx:id="colTotalMileage" prefWidth="75.0" text="Total Miles" />
+                        <TableColumn fx:id="colRentStartDate" prefWidth="75.0" text="Start Date" />
+                        <TableColumn fx:id="colRentEndDate" prefWidth="75.0" text="End Date" />
+                        <TableColumn fx:id="colDaysTotal" prefWidth="75.0" text="Total Days" />
+                        <TableColumn fx:id="colRateApplied" text="Rate Applied" />
+                        <TableColumn fx:id="colSubTotal" prefWidth="75.0" text="Sub-Total" />
+                        <TableColumn fx:id="colTaxRate" prefWidth="75.0" text="Tax Rate" />
+                        <TableColumn fx:id="colTaxAmount" prefWidth="75.0" text="Tax Amt" />
+                        <TableColumn fx:id="colOrderTotal" prefWidth="75.0" text="Order Total" />
+                        <TableColumn fx:id="colOrderStatus" prefWidth="75.0" text="Order Status" />
+                    </columns>
+                  </TableView>
+               </children>
+            </AnchorPane>
+        </content>
+      </ScrollPane>
+      <HBox alignment="CENTER_RIGHT" prefHeight="100.0" prefWidth="200.0" spacing="10.0">
+         <children>
+            <Button fx:id="btnNewRentalOrder" mnemonicParsing="false" onAction="#btnNewRentalOrderClick" prefWidth="150.0" text="New Rental Order ..." />
+            <Button fx:id="btnUpdateRentalOrder" mnemonicParsing="false" onAction="#btnUpdateRentalOrderClick" prefWidth="150.0" text="Update Rental Order ..." />
+            <Button fx:id="btnClose" mnemonicParsing="false" onAction="#btnCloseClick" prefWidth="80.0" text="Close" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding></HBox>
+   </children>
+</VBox>

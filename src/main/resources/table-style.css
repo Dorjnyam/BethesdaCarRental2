@@ -1,0 +1,21 @@
+/* table-style.css */
+.table-cell {
+    -fx-padding: 0 10px 0 10px; /* top, right, bottom, left */
+}
+
+
+.table-row-cell:odd .table-cell {
+    -fx-text-fill: yellow;
+}
+
+.table-row-cell:even .table-cell {
+    -fx-text-fill: white;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: red;
+}
+
+.table-row-cell:even {
+    -fx-background-color: orange;
+}
